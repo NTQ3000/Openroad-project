@@ -1,0 +1,29 @@
+
+20. Printing statistics.
+
+=== counter_8bit ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       23        - wires
+       30        - wire bits
+        4        - public wires
+       11        - public wire bits
+        4        - ports
+       11        - port bits
+       26  336.573 cells
+        8  200.192   sky130_fd_sc_hd__dfrtp_1
+        1   12.512   sky130_fd_sc_hd__ha_1
+        1   11.261   sky130_fd_sc_hd__mux2_2
+        4   15.014   sky130_fd_sc_hd__nand2_1
+        1    6.256   sky130_fd_sc_hd__nand4_1
+        1   12.512   sky130_fd_sc_hd__nand4_2
+        2    7.507   sky130_fd_sc_hd__nor2_1
+        1    10.01   sky130_fd_sc_hd__nor3_2
+        3   26.275   sky130_fd_sc_hd__xnor2_1
+        4   35.034   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\counter_8bit': 336.572800
+     of which used for sequential elements: 200.192000 (59.48%)
+
